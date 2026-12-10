@@ -1,0 +1,42 @@
+import HeroBackdrop from './motion/HeroBackdrop.jsx';
+
+export default function Hero() {
+  return (
+    <header className="hero" id="top">
+      <HeroBackdrop />
+      <div className="wrap">
+        <p className="eyebrow rise">My 2026 year in review</p>
+        <h1 className="title rise" style={{ '--d': '.1s' }}>
+          2026: the year I <em>refused to give up.</em>
+        </h1>
+        <p className="tag rise" style={{ '--d': '.25s' }}>
+          The year I kept moving, even when the road was difficult.
+        </p>
+        <a className="cta rise" style={{ '--d': '.4s' }} href="#who">
+          Walk with me ↓
+        </a>
+      </div>
+      <svg className="land" viewBox="0 170 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="glow" cx="51%" cy="64%" r="55%">
+            <stop offset="0" stopColor="#f2b35a" stopOpacity=".6" />
+            <stop offset=".45" stopColor="#ff9d8a" stopOpacity=".2" />
+            <stop offset="1" stopColor="#ff9d8a" stopOpacity="0" />
+          </radialGradient>
+          <linearGradient id="fadeTop" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="262">
+            <stop offset="0" stopColor="#000" />
+            <stop offset="1" stopColor="#fff" />
+          </linearGradient>
+          <mask id="glowMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420">
+            <rect width="1200" height="420" fill="url(#fadeTop)" />
+          </mask>
+        </defs>
+        <rect width="1200" height="420" fill="url(#glow)" mask="url(#glowMask)" />
+        <path d="M0 420V300L140 232L262 292L402 190L542 282L642 240L762 302L902 200L1042 272L1200 222V420Z" fill="#1c2354" />
+        <path d="M0 420V352L180 302L332 346L520 292L702 342L882 302L1052 346L1200 312V420Z" fill="#141a40" />
+        <path d="M600 420C540 384 700 364 652 326S590 292 616 264" fill="none" stroke="#f2b35a" strokeWidth="4" strokeLinecap="round" strokeDasharray="3 12" className="walk" />
+        <circle cx="616" cy="262" r="6" fill="#f7d08f" className="sun" />
+      </svg>
+    </header>
+  );
+}
