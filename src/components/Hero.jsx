@@ -19,9 +19,9 @@ export default function Hero() {
       <svg className="land" viewBox="0 170 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
         <defs>
           <radialGradient id="glow" cx="51%" cy="64%" r="55%">
-            <stop offset="0" stopColor="#f2b35a" stopOpacity=".6" />
-            <stop offset=".45" stopColor="#ff9d8a" stopOpacity=".2" />
-            <stop offset="1" stopColor="#ff9d8a" stopOpacity="0" />
+            <stop offset="0" stopColor="#ffd9a0" stopOpacity=".75" />
+            <stop offset=".45" stopColor="#ffb3cf" stopOpacity=".3" />
+            <stop offset="1" stopColor="#ffb3cf" stopOpacity="0" />
           </radialGradient>
           <linearGradient id="fadeTop" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="262">
             <stop offset="0" stopColor="#000" />
@@ -32,10 +32,11 @@ export default function Hero() {
           </mask>
         </defs>
         <rect width="1200" height="420" fill="url(#glow)" mask="url(#glowMask)" />
-        <path d="M0 420V300L140 232L262 292L402 190L542 282L642 240L762 302L902 200L1042 272L1200 222V420Z" fill="#1c2354" />
-        <path d="M0 420V352L180 302L332 346L520 292L702 342L882 302L1052 346L1200 312V420Z" fill="#141a40" />
-        <path d="M600 420C540 384 700 364 652 326S590 292 616 264" fill="none" stroke="#f2b35a" strokeWidth="4" strokeLinecap="round" strokeDasharray="3 12" className="walk" />
-        <circle cx="616" cy="262" r="6" fill="#f7d08f" className="sun" />
+        <path d="M0 420V300L140 232L262 292L402 190L542 282L642 240L762 302L902 200L1042 272L1200 222V420Z" fill="#9a5598" />
+        <path d="M0 420V352L180 302L332 346L520 292L702 342L882 302L1052 346L1200 312V420Z" fill="#6f3a82" />
+        <path d="M0 420V384Q300 336 600 378T1200 356V420Z" fill="#fff1f5" />
+        <path d="M600 420C540 384 700 364 652 326S590 292 616 264" fill="none" stroke="#e0568a" strokeWidth="4" strokeLinecap="round" strokeDasharray="3 12" className="walk" />
+        <circle cx="616" cy="262" r="6" fill="#ffd9a0" className="sun" />
       </svg>
     </header>
   );
