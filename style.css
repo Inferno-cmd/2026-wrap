@@ -289,8 +289,8 @@ main > .ch { margin-top: -2.5rem; border-radius: 2.5rem 2.5rem 0 0; }
 
 /* Invisible tap zones: left third goes back, the rest goes on. Press and hold pauses. */
 .s-zone { position: absolute; z-index: 2; top: 0; bottom: 0; border: 0; padding: 0; background: transparent; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-.s-prev { left: 0; width: 32%; }
-.s-next { right: 0; width: 68%; }
+.sz-prev { left: 0; width: 32%; }
+.sz-next { right: 0; width: 68%; }
 .s-zone:focus-visible { outline: 3px solid var(--sink); outline-offset: -8px; }
 
 .s-card { position: relative; z-index: 3; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 5.5rem 1.8rem 5rem; text-align: center; pointer-events: none; animation: s-card .6s cubic-bezier(.2, .8, .2, 1) both; }
@@ -374,3 +374,6 @@ main > .ch { margin-top: -2.5rem; border-radius: 2.5rem 2.5rem 0 0; }
   .tile, .tile-inner { transition: none; }
   .tile-emoji { animation: none; }
 }
+
+/* Hidden-message cards use a sentence instead of a number */
+.tile-num.sm { font-size: clamp(1.8rem, 2.6vw, 2.4rem); line-height: 1.05; letter-spacing: -.02em; }

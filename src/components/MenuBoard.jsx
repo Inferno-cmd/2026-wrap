@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
-const originalMenu = ['Chips', 'Samosas', 'Blended juice'];
-const newMenu = ['Fruit salad', 'Coffee', 'Porridge'];
+const originalPlan = ['A perfect schedule', 'A flawless first draft', 'Everything on time'];
+const newPlan = ['Flexibility', 'A backup plan', 'Asking for help'];
 
 export default function MenuBoard() {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -13,13 +13,13 @@ export default function MenuBoard() {
   return (
     <div className="board rv" data-pivot={isExpanded ? 'on' : 'off'}>
       <p className="board-tag">
-        {isExpanded ? 'The pivot · Menu expanded' : 'April · Opening menu'}
+        {isExpanded ? 'Version 2 · After the plot twist' : 'Version 1 · The tidy plan'}
       </p>
       <ul className="menu">
-        {originalMenu.map((item) => (
+        {originalPlan.map((item) => (
           <li key={item}><div>{item}</div></li>
         ))}
-        {newMenu.map((item) => (
+        {newPlan.map((item) => (
           <li className="new" aria-hidden={!isExpanded} key={item}>
             <div>{item} <span className="new-tag">New</span></div>
           </li>
@@ -27,8 +27,8 @@ export default function MenuBoard() {
       </ul>
       <p className="board-note" aria-live="polite">
         {isExpanded
-          ? 'Instead of giving up, I adjusted my business model and added fruit salad, coffee and porridge.'
-          : 'Chips, samosas and blended juice, served at a busy centre.'}
+          ? 'Instead of giving up, I changed the plan and kept the goal.'
+          : 'On paper, everything is neat, ordered and on schedule.'}
       </p>
       <button
         className="switch"
@@ -37,7 +37,7 @@ export default function MenuBoard() {
         onClick={toggleMenu}
       >
         <span className="track" aria-hidden="true"><span className="knob" /></span>
-        <span>Potato prices rise. The rain arrives.</span>
+        <span>Reality arrives. The plan changes.</span>
       </button>
     </div>
   );

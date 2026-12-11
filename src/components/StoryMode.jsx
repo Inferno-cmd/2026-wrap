@@ -240,7 +240,7 @@ export default function StoryMode({ onClose, onToast }) {
       ref={rootRef}
       role="dialog"
       aria-modal="true"
-      aria-label="2026 Wrapped story"
+      aria-label="The Year Nobody Saw, short version"
       onTouchStart={onTouchStart}
       onTouchEnd={onTouchEnd}
     >
@@ -262,12 +262,12 @@ export default function StoryMode({ onClose, onToast }) {
         </div>
 
         <div className="s-top">
-          <span className="s-brand">2026 Wrapped</span>
+          <span className="s-brand">The Year Nobody Saw</span>
           <button type="button" className="s-close" aria-label="Close story" onClick={() => onClose()}>✕</button>
         </div>
 
-        <button type="button" className="s-zone s-prev" aria-label="Previous card" onClick={() => tap('prev')} {...zoneProps} />
-        <button type="button" className="s-zone s-next" aria-label="Next card" onClick={() => tap('next')} {...zoneProps} />
+        <button type="button" className="s-zone sz-prev" aria-label="Previous card" onClick={() => tap('prev')} {...zoneProps} />
+        <button type="button" className="s-zone sz-next" aria-label="Next card" onClick={() => tap('next')} {...zoneProps} />
 
         <section className="s-card" key={card.id} aria-live="polite">
           <CardBody

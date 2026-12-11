@@ -117,7 +117,7 @@ export async function saveCardImage(card) {
   }
 
   ctx.font = '700 64px "Dancing Script", "Brush Script MT", cursive';
-  ctx.fillText('2026 Wrapped', W / 2, H - 170);
+  ctx.fillText('The Year Nobody Saw', W / 2, H - 170);
   ctx.globalAlpha = 0.7;
   ctx.font = '500 36px "DM Sans", system-ui, sans-serif';
   ctx.fillText(window.location.host, W / 2, H - 110);
@@ -128,7 +128,7 @@ export async function saveCardImage(card) {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `2026-wrapped-${card.id}.png`;
+  link.download = `the-year-nobody-saw-${card.id}.png`;
   document.body.appendChild(link);
   link.click();
   link.remove();

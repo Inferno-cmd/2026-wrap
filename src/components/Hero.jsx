@@ -5,20 +5,23 @@ export default function Hero({ onPlay }) {
     <header className="hero" id="top">
       <HeroBackdrop />
       <div className="wrap">
-        <p className="eyebrow rise">My 2026 year in review</p>
+        <p className="eyebrow rise">An untold story in seven chapters</p>
         <h1 className="title rise" style={{ '--d': '.1s' }}>
-          2026: the year I <em>refused to give up.</em>
+          2026: the year <em>nobody saw.</em>
         </h1>
         <p className="tag rise" style={{ '--d': '.25s' }}>
-          The year I kept moving, even when the road was difficult.
+          You thought you knew my 2026?
         </p>
-        <div className="cta-row rise" style={{ '--d': '.4s' }}>
-          <button className="cta" type="button" onClick={onPlay}>
-            Play my 2026 ▶
-          </button>
-          <a className="cta ghost" href="#who">
-            Read the full story ↓
+        <p className="tag rise" style={{ '--d': '.35s', fontSize: '1.15rem', opacity: 0.85, marginTop: '.6rem' }}>
+          A lot happened behind the scenes. This is the part that didn’t make it onto the timeline.
+        </p>
+        <div className="cta-row rise" style={{ '--d': '.5s' }}>
+          <a className="cta" href="#invite">
+            Step inside ↓
           </a>
+          <button className="cta ghost" type="button" onClick={onPlay}>
+            Watch the short version ▶
+          </button>
         </div>
       </div>
       <svg className="land" viewBox="0 170 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">

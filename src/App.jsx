@@ -8,8 +8,6 @@ import ChapterDream from './components/ChapterDream.jsx';
 import ChapterBusiness from './components/ChapterBusiness.jsx';
 import ChapterProfessional from './components/ChapterProfessional.jsx';
 import ChapterQuiet from './components/ChapterQuiet.jsx';
-import ChapterGrowth from './components/ChapterGrowth.jsx';
-import ChapterFun from './components/ChapterFun.jsx';
 import ChapterFaith from './components/ChapterFaith.jsx';
 import ChapterNext from './components/ChapterNext.jsx';
 import ClosingSection from './components/ClosingSection.jsx';
@@ -41,11 +39,9 @@ export default function App() {
       <main>
         <ChapterWho />
         <ChapterDream />
-        <ChapterBusiness />
         <ChapterProfessional />
+        <ChapterBusiness />
         <ChapterQuiet />
-        <ChapterGrowth />
-        <ChapterFun />
         <ChapterFaith />
         <ChapterNext />
         <ClosingSection onToast={setToastMessage} />

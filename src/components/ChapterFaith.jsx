@@ -6,18 +6,18 @@ export default function ChapterFaith() {
       sectionClass="s-faith"
       id="faith"
       labelId="t-faith"
-      chapter="Chapter 8 · My faith and hope"
-      title={<>Prayer kept me <em>steady.</em></>}
+      chapter="Chapter 6 · Hope against the odds"
+      title={<>Hope against <em>the odds.</em></>}
     >
       <div>
         <p className="lede rv">
-          Throughout the year, prayer and faith were important sources of encouragement.
+          There were days when the uncertainty was louder than my confidence.
         </p>
         <p className="rv mut">
-          There were moments when I could not see how everything would work out. I kept believing that difficult seasons do not last forever.
+          I questioned, I paused, and I tried again. Hope didn’t always feel strong, but somehow it stayed.
         </p>
         <blockquote className="quote rv">
-          I learned to appreciate small opportunities, celebrate progress and stay hopeful, even when things were not moving according to my expectations.
+          Hope isn’t the absence of doubt. It’s what keeps you going anyway.
         </blockquote>
       </div>
     </ChapterFrame>

@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
 
 const caption = [
-  '2026: The year I refused to give up.',
+  '2026: The Year Nobody Saw.',
   '',
-  'Not every year is about arriving at your destination. Some years are about finding the courage to keep walking, even when you cannot see the finish line.',
+  'You thought you knew my 2026? A lot happened behind the scenes.',
   '',
-  'In 2026 I chased fully funded graduate study in the United States, opened a food business in April and adapted it when prices and weather changed, and kept building practical AI and digital skills.',
+  'Some answers took time. Some people never saw the effort. But somewhere in the middle of all that uncertainty, I discovered that I could build, try, begin again and still believe.',
   '',
-  'Some victories are celebrated publicly. Others happen quietly, in the moments when you choose to try again. I am proud of the woman I am becoming.',
+  '2027, I am not coming with a perfect story. I am coming with unfinished dreams and the courage to continue.',
   '',
-  'On to 2027. #2026InReview #KeepWalking',
+  'The story isn’t over. #2026InReview #TheYearNobodySaw',
 ].join('\n');
 
 export default function ClosingSection({ onToast }) {
@@ -50,13 +50,21 @@ export default function ClosingSection({ onToast }) {
   return (
     <section className="ch s-end end" id="end" aria-labelledby="t-end">
       <div className="wrap">
-        <h2 className="kicker rv" id="t-end">The message of my story</h2>
-        <p className="bigquote rv">
-          Not every year is about arriving at your destination. Some years are about finding the courage to keep walking, even when you cannot see the finish line.
+        <h2 className="kicker rv" id="t-end">Dear 2026,</h2>
+        <p className="closing rv" style={{ marginTop: '1rem' }}>You didn’t give me everything I asked for.</p>
+        <p className="closing rv" style={{ marginTop: '1rem' }}>
+          Some doors stayed closed. Some people misunderstood me. Some promises became silence. Some nights were heavier than I could explain.
         </p>
-        <p className="closing rv">
-          Some victories are celebrated publicly. Others happen quietly, in the moments when you choose to try again. My 2026 was filled with both. And although I have not reached every destination I dreamed of, I am proud of the woman I am becoming.
+        <p className="closing rv" style={{ marginTop: '1rem' }}>
+          But somewhere in the middle of all that uncertainty, I discovered that I could build, try, begin again and still believe.
         </p>
+        <p className="closing rv" style={{ marginTop: '1rem' }}>
+          I am ending this chapter without all the answers, without every dream fulfilled, and without knowing exactly what comes next. But I am not ending it without hope.
+        </p>
+        <p className="bigquote rv" style={{ marginTop: '2.5rem' }}>
+          2027, I am not coming with a perfect story. I am coming with unfinished dreams and the courage to continue.
+        </p>
+        <p className="kicker rv" style={{ marginTop: '2rem' }}>The story isn’t over.</p>
         <div className="row rv">
           <button className="btn solid" ref={copyButtonRef} onClick={handleCopy} type="button">
             Copy a caption to share

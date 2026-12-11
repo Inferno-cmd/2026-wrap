@@ -1,25 +1,33 @@
 import ChapterFrame from './ChapterFrame.jsx';
 
+const startedWith = [
+  'A dream',
+  'A long list of questions',
+  'Stubborn hope',
+  'No guarantees',
+];
+
 export default function ChapterWho() {
   return (
     <ChapterFrame
       sectionClass="s-who"
       id="who"
       labelId="t-who"
-      chapter="Chapter 1 · Where I started"
-      title={<>Education was never just a <em>certificate.</em></>}
+      chapter="Chapter 1 · The audacity to begin"
+      title={<>The audacity to <em>begin.</em></>}
     >
       <div>
         <p className="lede rv">
-          I’m an Economics graduate who sees education as a door, not a destination.
+          Every big story begins somewhere. Mine began with a dream that was bigger than my circumstances, and a decision to try anyway.
         </p>
         <p className="rv mut">
-          To me it means opportunity, independence and the chance to build a different future.
+          I didn’t know how it would turn out. I only knew I couldn’t stay still.
         </p>
-        <p className="rv mut">
-          That belief shaped how I approach everything: with responsibility, perseverance and a habit of chasing opportunities.
-        </p>
-        <blockquote className="quote rv">My circumstances do not have to determine my future.</blockquote>
+        <h3 className="sub rv">What I started with</h3>
+        <ul className="chips rv">
+          {startedWith.map((item) => <li key={item}>{item}</li>)}
+        </ul>
+        <blockquote className="quote rv">A dream doesn’t need permission. It only needs a first step.</blockquote>
       </div>
     </ChapterFrame>
   );
