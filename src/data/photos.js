@@ -18,6 +18,12 @@
 */
 export const showPlaceholders = true;
 
+/*
+  Real photos: while this is false, the site always shows the illustrations, even if photo files are
+  sitting in src/assets/photos. Set it to true only if you want your own photos to replace them.
+*/
+export const useRealPhotos = false;
+
 export const photoInfo = {
   hero: { alt: '' },
   'dream-1': { alt: 'A graduation cap floating above a stack of books' },
