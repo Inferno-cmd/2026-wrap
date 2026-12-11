@@ -11,13 +11,13 @@ export default function ChapterWho() {
     >
       <div>
         <p className="lede rv">
-          I am a young Kenyan woman with a degree in Economics, awarded First Class Honours by Maasai Mara University.
+          I’m an Economics graduate who sees education as a door, not a destination.
         </p>
         <p className="rv mut">
-          I come from a humble background. To me, education represents opportunity, independence and the possibility of creating a different future.
+          To me it means opportunity, independence and the chance to build a different future.
         </p>
         <p className="rv mut">
-          Being the 14th child in a family of 17 shaped my understanding of responsibility, perseverance and the importance of pursuing opportunities.
+          That belief shaped how I approach everything: with responsibility, perseverance and a habit of chasing opportunities.
         </p>
         <blockquote className="quote rv">My circumstances do not have to determine my future.</blockquote>
       </div>

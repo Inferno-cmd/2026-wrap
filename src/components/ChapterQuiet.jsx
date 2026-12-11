@@ -4,7 +4,7 @@ const challenges = [
   'Applications that needed resources I did not have.',
   'Opportunities that did not work out as expected.',
   'Responses from institutions and employers that came late.',
-  'The weight of uncertainty. There were days I cried, prayed and wondered when things would fall into place.',
+  'The weight of uncertainty, and days when the finish line felt far away.',
 ];
 
 const quietProgress = [

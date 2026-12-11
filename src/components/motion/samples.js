@@ -4,11 +4,11 @@
 */
 
 const THEMES = {
-  hero: { top: '#0b1030', mid: '#2a2358', bot: '#f2b35a', accent: '#f7d08f' },
-  dream: { top: '#1c2354', mid: '#5a4a8a', bot: '#f6c47a', accent: '#fbe3b0' },
-  business: { top: '#8a3f5c', mid: '#e0794f', bot: '#f6c47a', accent: '#fff1d0' },
-  fun: { top: '#0f5a73', mid: '#1fa3b5', bot: '#bfeee9', accent: '#ffffff' },
-  next: { top: '#f19a5c', mid: '#f6c47a', bot: '#fbe3b0', accent: '#ffffff' },
+  hero: { top: '#2a1448', mid: '#a8467e', bot: '#ffb38a', accent: '#ffd9e6' },
+  dream: { top: '#cdb8f2', mid: '#e9a8d0', bot: '#ffe0cf', accent: '#fff3f8' },
+  business: { top: '#ff9ec0', mid: '#ffbd9a', bot: '#ffe6c0', accent: '#fff8ee' },
+  fun: { top: '#7fd6d0', mid: '#a8e6e0', bot: '#e6faf6', accent: '#ffffff' },
+  next: { top: '#ffb38a', mid: '#ffcf9e', bot: '#fff0cc', accent: '#ffffff' },
 };
 
 export function sampleFor(slot) {
@@ -26,9 +26,9 @@ export function sampleFor(slot) {
     <rect width='1600' height='1000' fill='url(#g)'/>
     ${stars}
     ${group === 'hero' ? `<ellipse cx='1000' cy='760' rx='620' ry='170' fill='${theme.accent}' opacity='.22'/>` : `<circle cx='${380 + k * 330}' cy='${540 - k * 40}' r='${110 + k * 12}' fill='${theme.accent}' opacity='.92'/>`}
-    <path d='M0 1000V720Q300 ${560 + k * 30} 640 700T1280 660T1600 700V1000Z' fill='#000' opacity='.28'/>
-    <path d='M0 1000V820Q400 ${700 - k * 20} 820 800T1600 780V1000Z' fill='#000' opacity='.4'/>
-    <text x='800' y='940' text-anchor='middle' font-family='sans-serif' font-size='40' fill='#fff' opacity='.7' letter-spacing='4'>ADD PHOTO: ${slot}.jpg</text>
+    <path d='M0 1000V720Q300 ${560 + k * 30} 640 700T1280 660T1600 700V1000Z' fill='#7a2f6a' opacity='.22'/>
+    <path d='M0 1000V820Q400 ${700 - k * 20} 820 800T1600 780V1000Z' fill='#7a2f6a' opacity='.34'/>
+    <text x='800' y='940' text-anchor='middle' font-family='sans-serif' font-size='40' fill='#fff' opacity='.8' letter-spacing='4'>ADD PHOTO: ${slot}.jpg</text>
   </svg>`;
 
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;

@@ -48,11 +48,6 @@ export default function ChapterDream() {
         <p className="rv" style={{ marginTop: '2rem' }}>
           I applied to several universities and scholarship programmes. The process held excitement, uncertainty, application expenses and the occasional disappointment. Nevertheless, I kept searching.
         </p>
-        <div className="note rv">
-          <p>
-            <b>The part few people saw.</b> International education is expensive, and I did not have the savings to comfortably cover applications, exams and tuition. Even reliable technology was sometimes hard to come by. I found ways to continue, and I refused to let the cost shrink the ambition.
-          </p>
-        </div>
       </div>
     </ChapterFrame>
   );

@@ -5,7 +5,7 @@ const caption = [
   '',
   'Not every year is about arriving at your destination. Some years are about finding the courage to keep walking, even when you cannot see the finish line.',
   '',
-  'I am an Economics graduate (First Class Honours, Maasai Mara University). In 2026 I chased fully funded graduate study in the United States, opened a food business in April and adapted it when prices and weather changed, and kept building practical AI and digital skills.',
+  'In 2026 I chased fully funded graduate study in the United States, opened a food business in April and adapted it when prices and weather changed, and kept building practical AI and digital skills.',
   '',
   'Some victories are celebrated publicly. Others happen quietly, in the moments when you choose to try again. I am proud of the woman I am becoming.',
   '',

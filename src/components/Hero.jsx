@@ -1,6 +1,6 @@
 import HeroBackdrop from './motion/HeroBackdrop.jsx';
 
-export default function Hero() {
+export default function Hero({ onPlay }) {
   return (
     <header className="hero" id="top">
       <HeroBackdrop />
@@ -12,9 +12,14 @@ export default function Hero() {
         <p className="tag rise" style={{ '--d': '.25s' }}>
           The year I kept moving, even when the road was difficult.
         </p>
-        <a className="cta rise" style={{ '--d': '.4s' }} href="#who">
-          Walk with me ↓
-        </a>
+        <div className="cta-row rise" style={{ '--d': '.4s' }}>
+          <button className="cta" type="button" onClick={onPlay}>
+            Play my 2026 ▶
+          </button>
+          <a className="cta ghost" href="#who">
+            Read the full story ↓
+          </a>
+        </div>
       </div>
       <svg className="land" viewBox="0 170 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
         <defs>
