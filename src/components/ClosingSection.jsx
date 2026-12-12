@@ -12,33 +12,12 @@ const caption = [
   'The story isn’t over. #2026InReview #TheYearNobodySaw',
 ].join('\n');
 
-const prefersReducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-
 export default function ClosingSection({ onToast }) {
   const [isShareOpen, setIsShareOpen] = useState(false);
-  // The letter starts sealed and opens by itself when it scrolls into view (open straight away without motion)
-  const [isLetterOpen, setIsLetterOpen] = useState(() => prefersReducedMotion() || !('IntersectionObserver' in window));
+  // The letter always starts sealed and opens only when the envelope is clicked
+  const [isLetterOpen, setIsLetterOpen] = useState(false);
   const textareaRef = useRef(null);
   const copyButtonRef = useRef(null);
-  const stageRef = useRef(null);
-  const autoOpened = useRef(false);
-
-  useEffect(() => {
-    if (isLetterOpen || autoOpened.current || !stageRef.current) return undefined;
-    let timer = 0;
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        autoOpened.current = true;
-        timer = window.setTimeout(() => setIsLetterOpen(true), 900);
-        observer.disconnect();
-      }
-    }, { threshold: 0.6 });
-    observer.observe(stageRef.current);
-    return () => {
-      observer.disconnect();
-      window.clearTimeout(timer);
-    };
-  }, [isLetterOpen]);
 
   useEffect(() => {
     if (isShareOpen) {
@@ -73,7 +52,7 @@ export default function ClosingSection({ onToast }) {
   return (
     <section className="ch s-end end" id="end" aria-label="Dear 2026, a closing letter">
       <div className="wrap lt-wrap">
-        <div className={`lt-stage${isLetterOpen ? ' open' : ''}`} ref={stageRef}>
+        <div className={`lt-stage${isLetterOpen ? ' open' : ''}`}>
           <button
             type="button"
             className="lt-envelope"
@@ -87,7 +66,7 @@ export default function ClosingSection({ onToast }) {
               <span className="lt-pocket" />
               <span className="lt-seal">♡</span>
             </span>
-            <span className="lt-hint">{isLetterOpen ? 'Fold it back up' : 'Tap to open the letter'}</span>
+            <span className="lt-hint">{isLetterOpen ? 'Fold it back up' : 'Tap the envelope to open the letter'}</span>
           </button>
 
           <div className="lt-drawer" id="lt-letter">
